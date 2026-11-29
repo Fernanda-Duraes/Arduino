@@ -4,6 +4,10 @@ Repositório dedicado ao desenvolvimento de projetos práticos utilizando Arduin
 
 Os projetos são desenvolvidos gradualmente, explorando conceitos fundamentais e aplicações práticas em sistemas embarcados.
 
+## Objetivo
+
+Consolidar conhecimentos de programação, eletrônica e sistemas embarcados por meio de projetos práticos, evoluindo gradualmente para aplicações mais complexas relacionadas à automação e ao controle de sistemas.
+
 ## Tecnologias e ferramentas
 
 - Arduino Uno
@@ -12,6 +16,3 @@ Os projetos são desenvolvidos gradualmente, explorando conceitos fundamentais e
 - Tinkercad Circuits
 - Componentes eletrônicos e protoboard
 
-## Objetivo
-
-Consolidar conhecimentos de programação, eletrônica e sistemas embarcados por meio de projetos práticos, evoluindo gradualmente para aplicações mais complexas relacionadas à automação e ao controle de sistemas.
