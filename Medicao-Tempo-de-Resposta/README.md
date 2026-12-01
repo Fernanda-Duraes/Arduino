@@ -28,6 +28,14 @@ O sistema recebe uma posição desejada e comanda o servomotor. O tempo de respo
 - Entradas e saídas digitais;
 - Comunicação serial.
 
+##Como executar os testes
+1. Clique em Start Simulation.
+2. Gire o potenciômetro até a posição desejada.
+3. Pressione o botão.
+4. Observe o servo se movimentando gradualmente.
+5. Quando alcançar a posição desejada, o LED acenderá.
+6. Confira o tempo de resposta no Monitor Serial.
+
 ## Arquivos
 
 - `MediçãoTempoResposta.cpp`: código-fonte do projeto.
