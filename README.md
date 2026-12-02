@@ -11,7 +11,7 @@ Consolidar conhecimentos de programação, eletrônica e sistemas embarcados por
 ## Tecnologias e ferramentas
 
 - Arduino Uno
-- Linguagem C/C++
+- Linguagem C++
 - Arduino IDE
 - Tinkercad Circuits
 - Componentes eletrônicos e protoboard
