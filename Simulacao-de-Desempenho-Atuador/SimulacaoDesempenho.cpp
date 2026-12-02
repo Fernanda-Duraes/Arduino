@@ -1,6 +1,6 @@
 
 /*
-  PROJETO 5 - SIMULACAO DE EFICIENCIA DE ATUADOR
+  PROJETO 5 - SIMULACAO DE DEGRADAÇÃO DO DESEMPENHO DE ATUADOR
 
   Arduino Uno + L293D + Motor DC
   Potenciometro 1: velocidade desejada (A0)
